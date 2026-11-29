@@ -1,0 +1,26 @@
+name: skills
+label: Skills
+description: My technical stack
+quick: true
+weight: 20
+categories:
+  - key: languages
+    items:
+      - TypeScript
+      - JavaScript
+      - Rust
+      - Python
+  - key: backend
+    items:
+      - Node.js
+      - Hono
+      - FastAPI
+      - REST APIs
+  - key: database
+    items:
+      - PostgreSQL
+      - MongoDB
+  - key: devops_tools
+    items:
+      - Docker
+      - Git

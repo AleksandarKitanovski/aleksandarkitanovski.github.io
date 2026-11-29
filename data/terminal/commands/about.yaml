@@ -1,0 +1,16 @@
+name: about
+label: About
+description: Information about me
+quick: true
+weight: 10
+greeting: Hello, World!
+person_name: "Aleksandar Kitanovski"
+summary: I'm a software engineer who builds backend systems, APIs and AI-powered products.
+details:
+  - I studied Computer Science at FINKI and I'm now doing a master's in
+    Intelligent Systems there. I started in data science and moved toward
+    software engineering. At Ludotech I work on backend services with Node.js,
+    Hono and PostgreSQL, and earlier with Rust and Python.
+quote:
+  text: I have yet to see any problem, however complicated, which, when looked at in the right way, did not become still more complicated.
+  author: Poul Anderson

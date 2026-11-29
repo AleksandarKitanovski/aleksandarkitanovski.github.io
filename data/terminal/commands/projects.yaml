@@ -1,0 +1,60 @@
+name: projects
+label: Projects
+description: View my portfolio projects
+quick: true
+weight: 40
+items:
+  - name: API-First Life Insurance Product
+    type: Work
+    role: Software engineer at Ludotech
+    tech:
+      - Node.js
+      - Hono
+      - PostgreSQL
+    description: An API-first life insurance product.
+  - name: AI-Powered Sales Call Analysis
+    type: Work
+    role: Software engineer at Ludotech
+    tech:
+      - Rust
+      - Python
+    description: Records sales calls, generates transcripts and summaries, and
+      extracts insights with AI. Integrates with CRMs, Google Meet and Microsoft Teams.
+  - name: LLM-Powered Chatbot Platform
+    type: Work
+    role: Data scientist at GrabIT
+    tech:
+      - Python
+      - FastAPI
+      - MongoDB
+      - Docker
+    description: A chatbot that replaced a legacy system, with a vector database for RAG.
+  - name: "Knowledge-assisted Prompting for Sentiment Transfer"
+    type: Research
+    role: Co-author, MIPRO 2026
+    tech:
+      - NLP
+      - Prompting
+    description: Research paper on sentiment transfer using knowledge-assisted prompting.
+  - name: DistilBERT and RoBERTa Models for Identification of Fake News
+    type: Research
+    role: Co-author, MIPRO 2023
+    tech:
+      - DistilBERT
+      - RoBERTa
+      - NLP
+    description: Compares DistilBERT and RoBERTa for fake news detection. RoBERTa scored slightly better.
+  - name: "Detecting Malware in Android Applications Using XGBoost"
+    type: Research
+    role: Co-author, CiiT 2023
+    tech:
+      - XGBoost
+      - Python
+    description: Compares XGBoost models across feature sets, evaluated with F1, precision, recall and PR curves.
+  - name: "logs2graphs: Data-driven Graph Representation and Visualization of Log Data"
+    type: Research
+    role: Co-author, CiiT 2022
+    tech:
+      - Python
+      - Graphs
+    description: Open-source system that builds graph representations of system logs for anomaly detection, log prediction and root cause analysis.

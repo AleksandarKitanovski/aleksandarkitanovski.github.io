@@ -1,0 +1,46 @@
+profile:
+  name: "Aleksandar Kitanovski"
+  title: Software Engineer
+  avatar: "images/avatar.svg"
+  description: Building backend systems, APIs and AI-powered products.
+  status:
+    label: Status
+    value: Currently at Ludotech
+    preference_label: Location
+    preference: North Macedonia · Remote
+  links:
+    - icon: github
+      label: github.com/AleksandarKitanovski
+      url: https://github.com/AleksandarKitanovski
+    - icon: linkedin
+      label: linkedin.com/in/aleksandar-kitanovski
+      url: https://www.linkedin.com/in/aleksandar-kitanovski/
+    - icon: mail
+      label: kitanovski.aleksandar@yahoo.com
+      url: mailto:kitanovski.aleksandar@yahoo.com
+
+sections:
+  - id: profile-stats
+    type: stats
+    title: Profile Stats
+    items:
+      - label: Focus
+        value: Backend & AI
+        accent: emerald
+      - label: Education
+        value: BSc CS, MSc in progress
+        accent: cyan
+      - label: Papers
+        value: 4 published
+        accent: amber
+  - id: core-stack
+    type: tags
+    title: Core Stack
+    items:
+      - Node.js
+      - Hono
+      - TypeScript
+      - PostgreSQL
+      - Python
+      - Rust
+      - Docker

@@ -1,0 +1,25 @@
+id: featured-projects
+type: projects
+icon: code
+title: Featured Projects
+items:
+  - title: API-First Life Insurance Product
+    role: Software engineer at Ludotech
+    description: An API-first life insurance product, built with Node.js, Hono
+      and PostgreSQL.
+    tech:
+      - Node.js
+      - Hono
+      - PostgreSQL
+    accent: emerald
+    type: Work
+  - title: AI-Powered Sales Call Analysis
+    role: Software engineer at Ludotech
+    description: Software for sales teams that records calls, generates
+      transcripts and summaries, and extracts insights with AI. Integrates with
+      CRM platforms, Google Meet and Microsoft Teams.
+    tech:
+      - Rust
+      - Python
+    accent: purple
+    type: Work

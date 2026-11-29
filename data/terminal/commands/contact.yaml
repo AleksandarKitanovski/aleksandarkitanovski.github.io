@@ -1,0 +1,15 @@
+name: contact
+label: Contact
+description: How to reach me
+quick: true
+weight: 50
+intro: Let's build something together!
+email: kitanovski.aleksandar@yahoo.com
+links:
+  - label: GitHub
+    text: https://github.com/AleksandarKitanovski
+    url: https://github.com/AleksandarKitanovski
+  - label: LinkedIn
+    text: https://www.linkedin.com/in/aleksandar-kitanovski/
+    url: https://www.linkedin.com/in/aleksandar-kitanovski/
+outro: Drop me a line or run the commands below to explore more.

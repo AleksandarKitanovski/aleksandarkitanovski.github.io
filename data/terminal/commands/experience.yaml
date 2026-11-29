@@ -1,0 +1,22 @@
+name: experience
+label: Experience
+description: Professional work history
+quick: true
+weight: 30
+roles:
+  - title: Software Engineer
+    company: Ludotech
+    period: May 2024 - Present
+    highlights:
+      - Building an API-first life insurance product with Node.js, Hono and PostgreSQL.
+      - Helped develop a sales platform, using Rust for the backend and Python for AI features.
+  - title: Data Scientist
+    company: GrabIT
+    period: Mar 2022 - Apr 2024
+    highlights:
+      - Contributed to chatbot development, from Transformer text classification to LLM-based systems.
+  - title: Machine Learning Intern
+    company: Nebb Group
+    period: Jul 2021 - Sep 2021
+    highlights:
+      - Worked on a system for anomaly detection based on machine learning methods.
