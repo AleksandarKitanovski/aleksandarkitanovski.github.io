@@ -1,6 +1,6 @@
 ---
 title: Blog
-description: Notes and write-ups.
+description: Welcome to my blog.
 type: posts
 cascade:
   - type: posts
