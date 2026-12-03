@@ -1,11 +1,11 @@
 ---
-title: Introduction
+title: "Turning an old PC into a Home Server"
 date: 2026-12-03
 weight: 1
 tags:
   - server
   - hardware
-summary: Introduction to building a home server out of an old PC.
+summary: How to find an old PC, get it working, and clean it up before turning it into a home server.
 ---
 
 In this series I will explain how to turn an old PC into a home server. Why on Earth would you need a home server, you ask? Well, lots of reasons, but the main one is that it's fun to build, and it can be quite useful.
