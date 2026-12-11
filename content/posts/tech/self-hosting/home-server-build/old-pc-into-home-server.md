@@ -8,6 +8,8 @@ tags:
 summary: How to find an old PC, get it working, and clean it up before turning it into a home server.
 ---
 
+## Series Introduction
+
 In this series I will explain how to turn an old PC into a home server. Why on Earth would you need a home server, you ask? Well, lots of reasons, but the main one is that it's fun to build, and it can be quite useful.
 
 I will also write a series where I tell you what I'm hosting on my home server, and how I did it. Of course, you're welcome to host anything you find useful on your own server.
