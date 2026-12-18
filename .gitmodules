@@ -1,3 +1,4 @@
 [submodule "themes/nerdy"]
 	path = themes/nerdy
-	url = https://github.com/hugo-themes/nerdy.git
+	url = https://github.com/AleksandarKitanovski/nerdy.git
+	branch = main
