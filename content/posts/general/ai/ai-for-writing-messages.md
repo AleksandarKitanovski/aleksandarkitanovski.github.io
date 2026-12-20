@@ -7,6 +7,8 @@ weight: 1
 tags:
   - ai
   - communication
+  - productivity
+  - opinion
 summary: Your AI writes the message, their AI summarizes it, and information gets lost at every step. Why it's better to just write it yourself.
 ---
 
